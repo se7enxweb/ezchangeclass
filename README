@@ -16,3 +16,5 @@ Features:
 - Batch conversion of existing objects, select 'Generate console
   parameters' on step 2 to get all the info.
 - Handles archived and other object versions as well.
+
+**Official status:** Officially Deprecated for Exponential 6.

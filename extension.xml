@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension name="ezchangeclass">
+    <metadata>
+        <name>ezchangeclass</name>
+        <version>1.2.2</version>
+        <status>deprecated</status>
+        <copyright>Copyright (C) Opencontent; Copyright (C) 2026 7x</copyright>
+        <license>see the LICENSE file</license>
+        <info_url>https://github.com/se7enxweb/ezchangeclass</info_url>
+    </metadata>
+</extension>

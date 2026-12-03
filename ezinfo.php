@@ -27,7 +27,8 @@ class ezchangeclassInfo
     function info()
     {
         return array( 'Name' => 'eZChangeclass extension',
-                      'Version' => '1.0',
+                      'Version' => '1.2.2',
+                      'Official status' => 'Deprecated',
                       'Copyright' => "Copyright (C) 2007-2013 Bartek Modzelewski",
                       'License' => 'GNU General Public License v2.0'
                      );
